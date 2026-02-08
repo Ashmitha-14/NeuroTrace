@@ -1,0 +1,14 @@
+flask
+pandas
+numpy
+scikit-learn
+xgboost
+shap
+torch
+streamlit
+matplotlib
+seaborn
+plotly
+requests
+joblib
+tqdm
